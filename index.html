@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klippijulkaisu</title>
+<meta name="claude:search" content="Home page, privacy policy and terms of service for Klippijulkaisu, a small personal desktop tool that uploads the owner's own sim racing gameplay clips to their own YouTube and TikTok accounts. A plain, formal one-page document with sections for each policy, in English and Finnish.">
+<style>
+/* VOICE: plain and formal, like a well-set memo
+   IDEA: a single printed policy leaflet
+   PICTURE: none beyond the clear table of what data goes where
+   COLOUR and TYPE: black on white, one deep teal for links and rules; Inter
+   LAYOUT: one calm column, section links at the top */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mut:light-dark(#555b61,#9fb0b4);--ac:light-dark(#0b5d63,#5cc3cb);--rule:light-dark(#dfe3e6,#24343a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;margin:48px 0 12px;padding-top:24px;border-top:2px solid var(--ac)}
+h3{font-size:17px;margin:24px 0 6px}
+p,li{max-width:68ch}
+.lead{font-size:18px;color:var(--mut)}
+a{color:var(--ac)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:24px 0 8px}
+nav a{font-weight:600;text-decoration:none;padding:10px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+.fi{color:var(--mut);font-size:15px}
+footer{margin-top:56px;color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+</style>
+</head>
+<body>
+<main>
+<h1>Klippijulkaisu</h1>
+<p class="lead">A small personal desktop tool that uploads my own sim racing gameplay clips to my own YouTube and TikTok accounts.</p>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of service</a><a href="#suomeksi">Suomeksi</a></nav>
+
+<h2 id="about">About</h2>
+<p>Klippijulkaisu runs on one home computer. It cuts short highlight clips from my own Assetto Corsa recordings, edits them, and uploads them to my own YouTube channel and my own TikTok account.</p>
+<p>It is a private, non-commercial project. It is not offered to the public, it has no user accounts of its own, and it is only used by its developer.</p>
+<p>Every TikTok post is reviewed and approved by hand on the computer before it is sent: I see the video, edit the caption and choose who can see it.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p>Last updated: 11 December 2026.</p>
+<h3>What the app accesses</h3>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>Where it is kept</th></tr></thead>
+<tbody>
+<tr><td>Google sign-in token (scope youtube.upload)</td><td>To upload videos to my own YouTube channel</td><td>Only in a file on my own computer</td></tr>
+<tr><td>TikTok sign-in token (scopes user.info.basic, video.publish)</td><td>To show which account is posting and to post my own videos</td><td>Only in a file on my own computer</td></tr>
+<tr><td>TikTok profile name and picture</td><td>Shown on the confirmation screen before posting</td><td>Not stored</td></tr>
+<tr><td>My own gameplay videos, titles and captions</td><td>Sent to YouTube or TikTok when uploaded</td><td>On my own computer and on the platform I upload to</td></tr>
+</tbody>
+</table>
+<h3>What the app does not do</h3>
+<ul>
+<li>It does not collect data about any other person.</li>
+<li>It has no server, no analytics, no advertising and no tracking.</li>
+<li>It does not sell, share or transfer data to anyone other than YouTube and TikTok, and only to upload my own videos.</li>
+<li>It does not read, change or delete existing videos, comments or other account data.</li>
+</ul>
+<h3>Google API Services</h3>
+<p>Klippijulkaisu's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Uploads to YouTube are also covered by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3>Removing access</h3>
+<p>Access can be withdrawn at any time: Google at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and TikTok in the app under Settings and privacy, Security, Manage app permissions. Deleting the token file on the computer removes all stored data.</p>
+<h3>Contact</h3>
+<p>Questions about this policy: use the support email shown on the app's Google sign-in screen.</p>
+
+<h2 id="terms">Terms of service</h2>
+<ol>
+<li>Klippijulkaisu is a personal tool used only by its developer. No one else is granted use of it.</li>
+<li>It is provided as is, without any warranty.</li>
+<li>All videos uploaded with it are the developer's own content, and the developer is responsible for them.</li>
+<li>Use of YouTube and TikTok through the app follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok Terms of Service</a> and TikTok's <a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en">Music Usage Confirmation</a>.</li>
+<li>These terms may be updated on this page.</li>
+</ol>
+
+<h2 id="suomeksi">Suomeksi</h2>
+<p class="fi">Klippijulkaisu on yksityinen, ei-kaupallinen työkalu, joka toimii yhdellä kotikoneella. Se tekee omista Assetto Corsa -tallenteistani klippejä ja lataa ne omalle YouTube-kanavalleni ja omalle TikTok-tililleni. Jokainen TikTok-julkaisu hyväksytään käsin ennen lähetystä.</p>
+<p class="fi">Tietosuoja: sovellus käsittelee vain omia kirjautumistunnuksiani ja omia videoitani. Tunnukset tallennetaan vain omalle koneelleni. Sovelluksella ei ole palvelinta, analytiikkaa tai mainontaa, eikä se luovuta tietoja kenellekään muulle kuin YouTubelle ja TikTokille omien videoideni lataamiseksi. Pääsyn voi perua milloin tahansa Googlen ja TikTokin asetuksista.</p>
+<p class="fi">Käyttöehdot: työkalu on vain kehittäjän omassa käytössä, se tarjotaan sellaisenaan ilman takuuta, ja kaikki ladattu sisältö on kehittäjän omaa.</p>
+
+<footer>Klippijulkaisu · personal project</footer>
+</main>
+</body>
+</html>
